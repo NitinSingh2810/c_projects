@@ -1,0 +1,1 @@
+Core C Programming Repository: Exploring the fundamentals of Computer Science through low-level implementation. This repo tracks my journey through advanced C concepts, from pointer manipulation to building modular management applications.
